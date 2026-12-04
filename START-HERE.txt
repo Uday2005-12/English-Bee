@@ -1,0 +1,17 @@
+ENGLISH BEE — WINDOWS STARTUP AND PHONE ACCESS
+
+1. Extract this ZIP completely.
+2. Open the EnglishBeeBuild folder.
+3. Double-click START-ENGLISH-BEE.bat.
+4. On this PC, Chrome opens at http://127.0.0.1:8765/
+5. To open on your phone, connect both devices to the same Wi-Fi network.
+6. On the PC, open Command Prompt and run: ipconfig
+7. Find the active Wi-Fi adapter’s IPv4 Address (for example 192.168.1.108).
+8. On the phone, open http://YOUR-PC-IP:8765/ (replace with that IPv4 address).
+9. Keep the PowerShell server window open. Press Ctrl+C in that window to stop it.
+
+If the phone cannot connect, allow inbound TCP port 8765 on the Windows Private network profile in Windows Defender Firewall. The server listens on the local network; use only on a trusted private Wi-Fi network.
+
+Note: ordinary HTTP access by local IP is suitable for testing and reading while both devices are on the same network. Service-worker offline caching on the phone requires HTTPS or localhost; this LAN address does not provide installable/offline PWA behaviour on Android.
+
+This version uses Windows PowerShell. Python is NOT required.

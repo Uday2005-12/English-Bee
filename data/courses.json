@@ -1,0 +1,66 @@
+[
+  {
+    "id": "8221151",
+    "title": "Introduction to Drama",
+    "subtitle": "From Greek tragedy to modern and postcolonial theatre",
+    "symbol": "🎭",
+    "units": [
+      "Drama: Meaning, Nature and Origins",
+      "Dramatic Forms and Elements",
+      "Aristotle’s Poetics",
+      "Sophocles: Antigone",
+      "Shakespeare: As You Like It",
+      "G. B. Shaw: Arms and the Man",
+      "Aphra Behn: The Rover",
+      "Wole Soyinka: The Lion and the Jewel"
+    ]
+  },
+  {
+    "id": "8221153",
+    "title": "Romantic Poetry",
+    "subtitle": "Six major poets and the imagination of the Romantic Age",
+    "symbol": "✒",
+    "units": [
+      "The Romantic Age: Background and Ideas",
+      "William Blake",
+      "William Wordsworth",
+      "Samuel Taylor Coleridge",
+      "George Gordon Byron",
+      "Percy Bysshe Shelley",
+      "John Keats"
+    ]
+  },
+  {
+    "id": "8221155",
+    "title": "History of English Literature",
+    "subtitle": "From Old English beginnings to modern and postmodern writing, with a Bangladesh perspective",
+    "symbol": "⌛",
+    "units": [
+      "Early and Middle English Period: Origins, Conquest and Language",
+      "The Age of Chaucer: Fourteenth-Century England",
+      "The Reformation Period: Humanism, Religion and Print",
+      "The Renaissance: Elizabethan, Jacobean and Puritan Literature",
+      "The Restoration Period: Theatre, Satire and Criticism",
+      "The Neoclassical Age: Enlightenment, Satire and the Rise of the Novel",
+      "The Romantic Age: Revolution, Imagination and Nature",
+      "The Victorian Age: Industrial Society, Realism and Moral Debate",
+      "Modern and Postmodern Ages: War, Experiment and New Narratives",
+      "English Literary History in Bangladesh: Education and Relevance",
+      "Comparative Review: Continuity and Change in English Literary History"
+    ]
+  },
+  {
+    "id": "8221157",
+    "title": "Postcolonial Literature",
+    "subtitle": "African and South Asian writing: language, identity, memory, borders and resistance",
+    "symbol": "🌍",
+    "units": [
+      "Introduction to Postcolonial Literature: History, Theory and Critical Vocabulary",
+      "Ngũgĩ wa Thiong’o: “The Language of African Literature”",
+      "Derek Walcott: “A Far Cry from Africa” and “Ruins of a Great House”",
+      "Amitav Ghosh: The Shadow Lines",
+      "Begum Rokeya: “Sultana’s Dream”",
+      "Niaz Zaman: “Didima’s Necklace”"
+    ]
+  }
+]
